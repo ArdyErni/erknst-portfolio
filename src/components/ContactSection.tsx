@@ -24,13 +24,13 @@ export function ContactSection() {
             </div>
 
             <div className="space-y-6 pt-8">
-              <a href="mailto:hello@eknst.net" className="flex items-center gap-4 group">
+              <a href="paerni.it@gmail.com" className="flex items-center gap-4 group">
                 <div className="h-14 w-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
                   <Mail size={24} />
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white/40 uppercase tracking-widest mb-1">Email Me</p>
-                  <p className="text-xl font-bold">hello@eknst.net</p>
+                  <p className="text-xl font-bold">paerni.it@gmail.com</p>
                 </div>
               </a>
 

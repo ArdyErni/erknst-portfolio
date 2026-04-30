@@ -9,7 +9,6 @@ const navLinks = [
   { name: 'Projects', href: '#projects' },
   { name: 'About', href: '#about' },
   { name: 'Skills', href: '#skills' },
-  { name: 'Contact', href: '#contact' },
 ];
 
 export function Navbar() {
@@ -31,7 +30,7 @@ export function Navbar() {
     )}>
       <div className="container mx-auto px-6 flex items-center justify-between">
         <a href="#home" className="text-2xl font-black tracking-tighter text-primary">
-          eknst<span className="text-foreground">.</span>
+          erknst<span className="text-foreground">.</span>
         </a>
 
         {/* Desktop Nav */}

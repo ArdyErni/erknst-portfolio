@@ -21,7 +21,7 @@ export function Hero() {
             </div>
             
             <h1 className="text-5xl md:text-7xl font-black leading-tight tracking-tight">
-              Hi, I'm <span className="text-primary">Ardy</span>
+              Hi, I'm <span className="text-primary">Paul Ardy</span>
             </h1>
             
             <p className="text-2xl md:text-3xl font-semibold text-muted-foreground">

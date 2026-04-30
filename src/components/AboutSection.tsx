@@ -38,6 +38,7 @@ export function AboutSection() {
             </p>
           </div>
 
+          {/* Profile Image on About Section */}
           <div className="order-1 lg:order-2">
             <div className="relative">
               <div className="bg-secondary/10 absolute inset-0 -m-8 rounded-[3rem] -rotate-3" />

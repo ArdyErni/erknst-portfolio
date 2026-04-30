@@ -9,7 +9,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex flex-col items-center md:items-start gap-2">
             <span className="text-2xl font-black tracking-tighter text-primary">
-              eknst<span className="text-white">.</span>
+              erknst<span className="text-white">.</span>
             </span>
             <p className="text-sm text-white/40">Full-Stack System Developer</p>
           </div>
@@ -22,7 +22,7 @@ export function Footer() {
           </div>
           
           <p className="text-xs text-white/40 font-medium">
-            &copy; {currentYear} Ardy Portfolio. All rights reserved.
+            &copy; {currentYear} Paul Ardy Erni Portfolio. All rights reserved.
           </p>
         </div>
       </div>
