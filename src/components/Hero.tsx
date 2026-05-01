@@ -3,6 +3,12 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Permanent_Marker} from 'next/font/google'
+
+const marker = Permanent_Marker({
+  weight: '400',
+  subsets: ['latin'],
+})
 
 export function Hero() {
   const profileImage = PlaceHolderImages.find(img => img.id === 'profile');
@@ -21,7 +27,7 @@ export function Hero() {
             </div>
             
             <h1 className="text-5xl md:text-7xl font-black leading-tight tracking-tight">
-              Hi, I'm <span className="text-primary">Paul Ardy</span>
+              Hi, I'm <span className="text-primary">Paul Ardy Erni</span>
             </h1>
             
             <p className="text-2xl md:text-3xl font-semibold text-muted-foreground">
